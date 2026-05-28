@@ -1,0 +1,3779 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-28T07:26:51.686794+00:00",
+    "grades_processed": [
+      "P3",
+      "P5"
+    ],
+    "document_count": 2,
+    "edge_count": 269,
+    "documents": [
+      {
+        "grade": "P3",
+        "source_file": "p3b.pdf",
+        "extraction_count": 11
+      },
+      {
+        "grade": "P5",
+        "source_file": "p5b.pdf",
+        "extraction_count": 8
+      }
+    ]
+  },
+  "tables": {
+    "Units": [
+      {
+        "unit_id": "U07ed00f76b6bdcec",
+        "grade": "P3",
+        "source_file": "p3b.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "p3b",
+        "unit_title": "Unit 1"
+      },
+      {
+        "unit_id": "U24efeeddf94680cd",
+        "grade": "P3",
+        "source_file": "p3b.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "p3b",
+        "unit_title": "Ming's busy week"
+      },
+      {
+        "unit_id": "U6c137830cf4791a0",
+        "grade": "P3",
+        "source_file": "p3b.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "p3b",
+        "unit_title": "Unit 2"
+      },
+      {
+        "unit_id": "U76db2159020db211",
+        "grade": "P3",
+        "source_file": "p3b.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "p3b",
+        "unit_title": "Unit 3"
+      },
+      {
+        "unit_id": "U1818fd12ad10a09a",
+        "grade": "P5",
+        "source_file": "p5b.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "p5b",
+        "unit_title": "Unit 2 More places to see in Hong Kong"
+      },
+      {
+        "unit_id": "Ua34ceb6507ecff0b",
+        "grade": "P5",
+        "source_file": "p5b.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "p5b",
+        "unit_title": "Unit 1"
+      },
+      {
+        "unit_id": "Uc39524f646c7b458",
+        "grade": "P5",
+        "source_file": "p5b.pdf",
+        "publisher": "Hong Kong Metropolitan University",
+        "textbook": "p5b",
+        "unit_title": "Unit 2"
+      }
+    ],
+    "GrammarPoints": [
+      {
+        "grammar_id": "Ge6e5ac466f558030",
+        "unit_id": "U24efeeddf94680cd",
+        "grammar_point": "Use the simple past tense to describe past events."
+      },
+      {
+        "grammar_id": "Gb53453b0ffb065e2",
+        "unit_id": "U24efeeddf94680cd",
+        "grammar_point": "Use the simple past tense to ask questions."
+      },
+      {
+        "grammar_id": "Gc55ce3647cd2b577",
+        "unit_id": "U24efeeddf94680cd",
+        "grammar_point": "Use prepositions to indicate time."
+      },
+      {
+        "grammar_id": "Gdda07b0cacc783c5",
+        "unit_id": "U24efeeddf94680cd",
+        "grammar_point": "Use capital letters to begin days of the week."
+      },
+      {
+        "grammar_id": "G39d8244993f61183",
+        "unit_id": "U07ed00f76b6bdcec",
+        "grammar_point": "simple past tense to talk about past events"
+      },
+      {
+        "grammar_id": "G10a056e1b09c5331",
+        "unit_id": "U07ed00f76b6bdcec",
+        "grammar_point": "reporting verbs in direct speech"
+      },
+      {
+        "grammar_id": "G604a59fd53023fcb",
+        "unit_id": "U07ed00f76b6bdcec",
+        "grammar_point": "formulaic expressions to request help"
+      },
+      {
+        "grammar_id": "G5eff53bc214bd79f",
+        "unit_id": "U6c137830cf4791a0",
+        "grammar_point": "simple past tense to ask questions"
+      },
+      {
+        "grammar_id": "Ga81508a9c356717e",
+        "unit_id": "U76db2159020db211",
+        "grammar_point": "Simple present"
+      },
+      {
+        "grammar_id": "Gdb8ecc3d7ce7f9ca",
+        "unit_id": "U76db2159020db211",
+        "grammar_point": "Present continuous (is/am/are)"
+      },
+      {
+        "grammar_id": "Gc310a755ee9614d4",
+        "unit_id": "U76db2159020db211",
+        "grammar_point": "Simple past"
+      },
+      {
+        "grammar_id": "G7e3b6d52560977bd",
+        "unit_id": "U76db2159020db211",
+        "grammar_point": "Irregular verbs"
+      },
+      {
+        "grammar_id": "Gd23d2df443a956f5",
+        "unit_id": "U1818fd12ad10a09a",
+        "grammar_point": "Use 'for' and 'since' to talk about time"
+      },
+      {
+        "grammar_id": "G23e5f1a2c6f1e2ac",
+        "unit_id": "U1818fd12ad10a09a",
+        "grammar_point": "Use the present perfect tense to ask and answer questions"
+      },
+      {
+        "grammar_id": "Gd37858ab001ac975",
+        "unit_id": "U1818fd12ad10a09a",
+        "grammar_point": "Use 'ever' and 'never' to ask and answer questions"
+      },
+      {
+        "grammar_id": "Ge16bfceccd330313",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "grammar_point": "use ‘for’ and ‘since’ to talk about time"
+      },
+      {
+        "grammar_id": "Gad7e2f546a10bd97",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "grammar_point": "use the present perfect tense to ask and answer questions"
+      },
+      {
+        "grammar_id": "G9af48221649d2204",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "grammar_point": "use ‘ever’ and ‘never’ to ask and answer questions"
+      },
+      {
+        "grammar_id": "Gfc622923bf320b9e",
+        "unit_id": "Uc39524f646c7b458",
+        "grammar_point": "How to make suggestions and give responses"
+      },
+      {
+        "grammar_id": "Gcf90395b038c1a8d",
+        "unit_id": "Uc39524f646c7b458",
+        "grammar_point": "Present perfect tense (\"I've been to...\", \"Have you been to...yet?\")"
+      },
+      {
+        "grammar_id": "G88a06d5f5a8677e6",
+        "unit_id": "Uc39524f646c7b458",
+        "grammar_point": "Present perfect continuous / \"since\" + date (\"I have been here since the 10th of May.\")"
+      },
+      {
+        "grammar_id": "Gef6ff7a56bcda732",
+        "unit_id": "Uc39524f646c7b458",
+        "grammar_point": "\"will\" for future (\"I will be here for one week.\")"
+      },
+      {
+        "grammar_id": "Gcfa5dabf0dddd747",
+        "unit_id": "Uc39524f646c7b458",
+        "grammar_point": "\"do\" for simple present questions (\"Do you like...?\")"
+      },
+      {
+        "grammar_id": "G299cac56c5671f46",
+        "unit_id": "Uc39524f646c7b458",
+        "grammar_point": "\"When did...?\" for past simple questions"
+      }
+    ],
+    "VocabularyThemes": [
+      {
+        "vocab_theme_id": "VTce192e75e6d7399a",
+        "unit_id": "U24efeeddf94680cd",
+        "theme": "Places and activities"
+      },
+      {
+        "vocab_theme_id": "VT3fef2cc5d70c99a3",
+        "unit_id": "U24efeeddf94680cd",
+        "theme": "days and activities"
+      },
+      {
+        "vocab_theme_id": "VTb5f5349545a30cd3",
+        "unit_id": "U07ed00f76b6bdcec",
+        "theme": "helping people"
+      },
+      {
+        "vocab_theme_id": "VTe9ff80d9110e978e",
+        "unit_id": "U6c137830cf4791a0",
+        "theme": "activities"
+      },
+      {
+        "vocab_theme_id": "VT07c9bdb3cab88bdb",
+        "unit_id": "U76db2159020db211",
+        "theme": "Irregular verbs"
+      },
+      {
+        "vocab_theme_id": "VT9b7973cd72856e23",
+        "unit_id": "U76db2159020db211",
+        "theme": "Vocabulary list"
+      },
+      {
+        "vocab_theme_id": "VT5bcaad952ceefcf6",
+        "unit_id": "U6c137830cf4791a0",
+        "theme": "Actions/Phrases"
+      },
+      {
+        "vocab_theme_id": "VTcb4525b875ea5a6b",
+        "unit_id": "U76db2159020db211",
+        "theme": "Days/Time"
+      },
+      {
+        "vocab_theme_id": "VT8553d86bf867da41",
+        "unit_id": "U76db2159020db211",
+        "theme": "Activities"
+      },
+      {
+        "vocab_theme_id": "VTd1b2676dfe525be4",
+        "unit_id": "U07ed00f76b6bdcec",
+        "theme": "shops"
+      },
+      {
+        "vocab_theme_id": "VT0720492eb5ad73d1",
+        "unit_id": "U1818fd12ad10a09a",
+        "theme": "Places and activities"
+      },
+      {
+        "vocab_theme_id": "VT69de033ea11ab639",
+        "unit_id": "U1818fd12ad10a09a",
+        "theme": "what tourists do in Hong Kong"
+      },
+      {
+        "vocab_theme_id": "VTef99355fae63f486",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "theme": "things to do in Hong Kong"
+      },
+      {
+        "vocab_theme_id": "VTafc9f7047e9a5831",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "Countries and nationalities"
+      },
+      {
+        "vocab_theme_id": "VTffb077483c304f7e",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "What tourists do in Hong Kong"
+      },
+      {
+        "vocab_theme_id": "VT43f2fdbc0ee5f222",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "theme": "Countries and nationalities"
+      },
+      {
+        "vocab_theme_id": "VT763a2729d235afe9",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "theme": "Food and cooking methods"
+      },
+      {
+        "vocab_theme_id": "VT5bb75aa0153e6a18",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "places to see in Hong Kong"
+      },
+      {
+        "vocab_theme_id": "VT674ec2c4ce2588f6",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "travel guide"
+      },
+      {
+        "vocab_theme_id": "VTcd91f5743e686aaf",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "international food"
+      },
+      {
+        "vocab_theme_id": "VT53236323572f8c69",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "tour guide book"
+      },
+      {
+        "vocab_theme_id": "VT146b0d5d710d2110",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "Travel and tourism"
+      },
+      {
+        "vocab_theme_id": "VT518fdb906b5d2443",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "Food and preferences"
+      },
+      {
+        "vocab_theme_id": "VT2aff394e9790a4d3",
+        "unit_id": "Uc39524f646c7b458",
+        "theme": "Hong Kong landmarks"
+      }
+    ],
+    "VocabularyWords": [
+      {
+        "vocab_word_id": "VW204cf07224957709",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "go jogging"
+      },
+      {
+        "vocab_word_id": "VW0b30332368e8de82",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "go cycling"
+      },
+      {
+        "vocab_word_id": "VWba6b57043e58df37",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "play volleyball"
+      },
+      {
+        "vocab_word_id": "VW6f5358f7977a3f41",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "yesterday"
+      },
+      {
+        "vocab_word_id": "VW09d25dd8341c3ac3",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "today"
+      },
+      {
+        "vocab_word_id": "VW285e6b9d31f870c3",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "tomorrow"
+      },
+      {
+        "vocab_word_id": "VWf6ab2dfe772fb74e",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "last night"
+      },
+      {
+        "vocab_word_id": "VWd574cf6f388f627c",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "last week"
+      },
+      {
+        "vocab_word_id": "VW29c272fa6b7bdbae",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "at the weekend"
+      },
+      {
+        "vocab_word_id": "VWa6e88fb759d1bc59",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "Monday"
+      },
+      {
+        "vocab_word_id": "VW41c62975723a681e",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "Tuesday"
+      },
+      {
+        "vocab_word_id": "VW39796a26cd03c4f7",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "Wednesday"
+      },
+      {
+        "vocab_word_id": "VWcd84d8af5c5096ce",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "Thursday"
+      },
+      {
+        "vocab_word_id": "VWd3d627937ef2e18a",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "Friday"
+      },
+      {
+        "vocab_word_id": "VW3e4ea05f1a87839f",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "Saturday"
+      },
+      {
+        "vocab_word_id": "VW856305c803fbd550",
+        "unit_id": "U24efeeddf94680cd",
+        "word": "Sunday"
+      },
+      {
+        "vocab_word_id": "VW7c5c3171397d1aa6",
+        "unit_id": "U76db2159020db211",
+        "word": "be"
+      },
+      {
+        "vocab_word_id": "VWd9974e037972556a",
+        "unit_id": "U76db2159020db211",
+        "word": "being"
+      },
+      {
+        "vocab_word_id": "VW70fc577fd69c7cb6",
+        "unit_id": "U76db2159020db211",
+        "word": "was/were"
+      },
+      {
+        "vocab_word_id": "VW8eeba58013c085c2",
+        "unit_id": "U76db2159020db211",
+        "word": "bring"
+      },
+      {
+        "vocab_word_id": "VWe0560e82aeb3475b",
+        "unit_id": "U76db2159020db211",
+        "word": "bringing"
+      },
+      {
+        "vocab_word_id": "VW62171ecce6ea7e15",
+        "unit_id": "U76db2159020db211",
+        "word": "brought"
+      },
+      {
+        "vocab_word_id": "VW093188dfc98c0093",
+        "unit_id": "U76db2159020db211",
+        "word": "buy"
+      },
+      {
+        "vocab_word_id": "VW298fceefe74b8eff",
+        "unit_id": "U76db2159020db211",
+        "word": "buying"
+      },
+      {
+        "vocab_word_id": "VWb02702d3ed79e4d0",
+        "unit_id": "U76db2159020db211",
+        "word": "bought"
+      },
+      {
+        "vocab_word_id": "VW76b348366457b320",
+        "unit_id": "U76db2159020db211",
+        "word": "do"
+      },
+      {
+        "vocab_word_id": "VW499ee28979bf64f0",
+        "unit_id": "U76db2159020db211",
+        "word": "doing"
+      },
+      {
+        "vocab_word_id": "VWc667882bc3584e66",
+        "unit_id": "U76db2159020db211",
+        "word": "did"
+      },
+      {
+        "vocab_word_id": "VW4da47d8187b18e25",
+        "unit_id": "U76db2159020db211",
+        "word": "draw"
+      },
+      {
+        "vocab_word_id": "VW85b163a51f79bf60",
+        "unit_id": "U76db2159020db211",
+        "word": "drawing"
+      },
+      {
+        "vocab_word_id": "VW0813e24ae3c78e41",
+        "unit_id": "U76db2159020db211",
+        "word": "drew"
+      },
+      {
+        "vocab_word_id": "VW5f6684cf264c320d",
+        "unit_id": "U76db2159020db211",
+        "word": "eat"
+      },
+      {
+        "vocab_word_id": "VW1ac45c7566c20c36",
+        "unit_id": "U76db2159020db211",
+        "word": "eating"
+      },
+      {
+        "vocab_word_id": "VW359630285d069664",
+        "unit_id": "U76db2159020db211",
+        "word": "ate"
+      },
+      {
+        "vocab_word_id": "VW3077a75079bf24fd",
+        "unit_id": "U76db2159020db211",
+        "word": "fall"
+      },
+      {
+        "vocab_word_id": "VWbcc01ec73d9d5321",
+        "unit_id": "U76db2159020db211",
+        "word": "falling"
+      },
+      {
+        "vocab_word_id": "VWa28a01df7674549e",
+        "unit_id": "U76db2159020db211",
+        "word": "fell"
+      },
+      {
+        "vocab_word_id": "VW0549e7ef687747b7",
+        "unit_id": "U76db2159020db211",
+        "word": "find"
+      },
+      {
+        "vocab_word_id": "VWdaeddd5220809b89",
+        "unit_id": "U76db2159020db211",
+        "word": "finding"
+      },
+      {
+        "vocab_word_id": "VWc5f9afe898681e1f",
+        "unit_id": "U76db2159020db211",
+        "word": "found"
+      },
+      {
+        "vocab_word_id": "VW11617fdfd4d2d5c2",
+        "unit_id": "U76db2159020db211",
+        "word": "fly"
+      },
+      {
+        "vocab_word_id": "VW780abbfd0b4942f9",
+        "unit_id": "U76db2159020db211",
+        "word": "flying"
+      },
+      {
+        "vocab_word_id": "VW0dead9cca25f9011",
+        "unit_id": "U76db2159020db211",
+        "word": "flew"
+      },
+      {
+        "vocab_word_id": "VWdc17ccd3549102e9",
+        "unit_id": "U76db2159020db211",
+        "word": "get"
+      },
+      {
+        "vocab_word_id": "VW9fa2daaecf318655",
+        "unit_id": "U76db2159020db211",
+        "word": "getting"
+      },
+      {
+        "vocab_word_id": "VW84a6ce07fb5a9558",
+        "unit_id": "U76db2159020db211",
+        "word": "got"
+      },
+      {
+        "vocab_word_id": "VWfc3588d34e5de12c",
+        "unit_id": "U76db2159020db211",
+        "word": "give"
+      },
+      {
+        "vocab_word_id": "VW2fdc9cce7ebc91b9",
+        "unit_id": "U76db2159020db211",
+        "word": "giving"
+      },
+      {
+        "vocab_word_id": "VWc77452b7e506c5f9",
+        "unit_id": "U76db2159020db211",
+        "word": "gave"
+      },
+      {
+        "vocab_word_id": "VWa396b1b9f9364ddb",
+        "unit_id": "U76db2159020db211",
+        "word": "go"
+      },
+      {
+        "vocab_word_id": "VW2f79f262fa1e93f0",
+        "unit_id": "U76db2159020db211",
+        "word": "going"
+      },
+      {
+        "vocab_word_id": "VW3a3163b740a449c2",
+        "unit_id": "U76db2159020db211",
+        "word": "went"
+      },
+      {
+        "vocab_word_id": "VW0d88d057cd7002d6",
+        "unit_id": "U76db2159020db211",
+        "word": "have"
+      },
+      {
+        "vocab_word_id": "VW545c651d851d7b6d",
+        "unit_id": "U76db2159020db211",
+        "word": "having"
+      },
+      {
+        "vocab_word_id": "VW26c12103ed1aeb28",
+        "unit_id": "U76db2159020db211",
+        "word": "had"
+      },
+      {
+        "vocab_word_id": "VW85593362c16e9d07",
+        "unit_id": "U76db2159020db211",
+        "word": "hide"
+      },
+      {
+        "vocab_word_id": "VWb37e8ddb0d64aa0c",
+        "unit_id": "U76db2159020db211",
+        "word": "hiding"
+      },
+      {
+        "vocab_word_id": "VW0248aa5cdb0f8c07",
+        "unit_id": "U76db2159020db211",
+        "word": "hid"
+      },
+      {
+        "vocab_word_id": "VWd4a59163d5f948e4",
+        "unit_id": "U76db2159020db211",
+        "word": "make"
+      },
+      {
+        "vocab_word_id": "VW003f10d10278ffdb",
+        "unit_id": "U76db2159020db211",
+        "word": "making"
+      },
+      {
+        "vocab_word_id": "VW37c4ad9237df3cfa",
+        "unit_id": "U76db2159020db211",
+        "word": "made"
+      },
+      {
+        "vocab_word_id": "VW2d5157ef6cbc8c9f",
+        "unit_id": "U76db2159020db211",
+        "word": "meet"
+      },
+      {
+        "vocab_word_id": "VWc65e7c63bfecd235",
+        "unit_id": "U76db2159020db211",
+        "word": "meeting"
+      },
+      {
+        "vocab_word_id": "VWdba601de8a1cd6da",
+        "unit_id": "U76db2159020db211",
+        "word": "met"
+      },
+      {
+        "vocab_word_id": "VW491725d00e08a4f3",
+        "unit_id": "U76db2159020db211",
+        "word": "read"
+      },
+      {
+        "vocab_word_id": "VWb038af1520242b2d",
+        "unit_id": "U76db2159020db211",
+        "word": "reading"
+      },
+      {
+        "vocab_word_id": "VW4b8bd474bd246cfc",
+        "unit_id": "U76db2159020db211",
+        "word": "read"
+      },
+      {
+        "vocab_word_id": "VWffb86c44deb9619e",
+        "unit_id": "U76db2159020db211",
+        "word": "ride"
+      },
+      {
+        "vocab_word_id": "VWe8e9c1b07e3f7e47",
+        "unit_id": "U76db2159020db211",
+        "word": "riding"
+      },
+      {
+        "vocab_word_id": "VWb6090094c241fece",
+        "unit_id": "U76db2159020db211",
+        "word": "rode"
+      },
+      {
+        "vocab_word_id": "VWd021f0e2d8dfa7d3",
+        "unit_id": "U76db2159020db211",
+        "word": "say"
+      },
+      {
+        "vocab_word_id": "VWaf9a488957e7a876",
+        "unit_id": "U76db2159020db211",
+        "word": "saying"
+      },
+      {
+        "vocab_word_id": "VW4c8c1ddb65c6a626",
+        "unit_id": "U76db2159020db211",
+        "word": "said"
+      },
+      {
+        "vocab_word_id": "VWc5a4bdd3af56ec0f",
+        "unit_id": "U76db2159020db211",
+        "word": "see"
+      },
+      {
+        "vocab_word_id": "VW94f9f9263112a3c0",
+        "unit_id": "U76db2159020db211",
+        "word": "seeing"
+      },
+      {
+        "vocab_word_id": "VWc7126d9ee479c6e1",
+        "unit_id": "U76db2159020db211",
+        "word": "saw"
+      },
+      {
+        "vocab_word_id": "VW473b88f2bca778c3",
+        "unit_id": "U76db2159020db211",
+        "word": "sing"
+      },
+      {
+        "vocab_word_id": "VWa76bd0e252c63933",
+        "unit_id": "U76db2159020db211",
+        "word": "singing"
+      },
+      {
+        "vocab_word_id": "VWd9305479189a865a",
+        "unit_id": "U76db2159020db211",
+        "word": "sang"
+      },
+      {
+        "vocab_word_id": "VW33d3091c62d6842e",
+        "unit_id": "U76db2159020db211",
+        "word": "sit"
+      },
+      {
+        "vocab_word_id": "VW4a23af86bd80611b",
+        "unit_id": "U76db2159020db211",
+        "word": "sitting"
+      },
+      {
+        "vocab_word_id": "VW98073233774f7969",
+        "unit_id": "U76db2159020db211",
+        "word": "sat"
+      },
+      {
+        "vocab_word_id": "VWc534c9769adc6b0b",
+        "unit_id": "U76db2159020db211",
+        "word": "sleep"
+      },
+      {
+        "vocab_word_id": "VWa1b0b2a2ac216995",
+        "unit_id": "U76db2159020db211",
+        "word": "sleeping"
+      },
+      {
+        "vocab_word_id": "VWdc3580a3954b60a5",
+        "unit_id": "U76db2159020db211",
+        "word": "slept"
+      },
+      {
+        "vocab_word_id": "VWca30784037b97b14",
+        "unit_id": "U76db2159020db211",
+        "word": "swim"
+      },
+      {
+        "vocab_word_id": "VWa911d5966c7fff23",
+        "unit_id": "U76db2159020db211",
+        "word": "swimming"
+      },
+      {
+        "vocab_word_id": "VW0634f30b3f656b3e",
+        "unit_id": "U76db2159020db211",
+        "word": "swam"
+      },
+      {
+        "vocab_word_id": "VW1ea0eaf9bf3afa80",
+        "unit_id": "U76db2159020db211",
+        "word": "tell"
+      },
+      {
+        "vocab_word_id": "VW2a0fc6cd3b1219fe",
+        "unit_id": "U76db2159020db211",
+        "word": "telling"
+      },
+      {
+        "vocab_word_id": "VW5939e213232c0dcf",
+        "unit_id": "U76db2159020db211",
+        "word": "told"
+      },
+      {
+        "vocab_word_id": "VW0ec41f21cb9b28f4",
+        "unit_id": "U76db2159020db211",
+        "word": "write"
+      },
+      {
+        "vocab_word_id": "VW63fcaca12326b120",
+        "unit_id": "U76db2159020db211",
+        "word": "writing"
+      },
+      {
+        "vocab_word_id": "VW368d879ce204cd24",
+        "unit_id": "U76db2159020db211",
+        "word": "wrote"
+      },
+      {
+        "vocab_word_id": "VW6969121051c00397",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "boutique"
+      },
+      {
+        "vocab_word_id": "VW4cea7a6bde05f02a",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "shoe shop"
+      },
+      {
+        "vocab_word_id": "VW08403535904e3317",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "music shop"
+      },
+      {
+        "vocab_word_id": "VW87df97625905a9f8",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "computer shop"
+      },
+      {
+        "vocab_word_id": "VW67b31a5b93dfc560",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "sports shop"
+      },
+      {
+        "vocab_word_id": "VW0d29869ecb2a5de5",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "sweater"
+      },
+      {
+        "vocab_word_id": "VWe76e4408795c9f34",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "CD"
+      },
+      {
+        "vocab_word_id": "VW4598f93c62da0140",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "laptop computer"
+      },
+      {
+        "vocab_word_id": "VWf30aafd71155a676",
+        "unit_id": "U07ed00f76b6bdcec",
+        "word": "sports shoe"
+      },
+      {
+        "vocab_word_id": "VW7b33eb2f099dbeeb",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "visit old people"
+      },
+      {
+        "vocab_word_id": "VW054f76572352413a",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "nod your head"
+      },
+      {
+        "vocab_word_id": "VW3a3604641bbf5d3a",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "wave goodbye"
+      },
+      {
+        "vocab_word_id": "VWe9dea9942798cc13",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "take a box down"
+      },
+      {
+        "vocab_word_id": "VWf3f7d6f292899f60",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "buy a flag"
+      },
+      {
+        "vocab_word_id": "VWfdd1a2a9e9b9ded5",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "show the way"
+      },
+      {
+        "vocab_word_id": "VW252c54762160db3a",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "give someone my seat"
+      },
+      {
+        "vocab_word_id": "VW9e29df020a9d1caf",
+        "unit_id": "U6c137830cf4791a0",
+        "word": "carry a bag"
+      },
+      {
+        "vocab_word_id": "VW5b0c813af6751477",
+        "unit_id": "U76db2159020db211",
+        "word": "yesterday"
+      },
+      {
+        "vocab_word_id": "VWb326fe095fea3784",
+        "unit_id": "U76db2159020db211",
+        "word": "today"
+      },
+      {
+        "vocab_word_id": "VW487c45164e39259b",
+        "unit_id": "U76db2159020db211",
+        "word": "tomorrow"
+      },
+      {
+        "vocab_word_id": "VWdca918bc78f95216",
+        "unit_id": "U76db2159020db211",
+        "word": "weekend"
+      },
+      {
+        "vocab_word_id": "VW698a3d4dd2ae90c8",
+        "unit_id": "U76db2159020db211",
+        "word": "go jogging"
+      },
+      {
+        "vocab_word_id": "VW950250aa425cb560",
+        "unit_id": "U76db2159020db211",
+        "word": "watch a movie"
+      },
+      {
+        "vocab_word_id": "VW688b2361d06093bd",
+        "unit_id": "U76db2159020db211",
+        "word": "play volleyball"
+      },
+      {
+        "vocab_word_id": "VWe5324af3b5f6b3b3",
+        "unit_id": "U76db2159020db211",
+        "word": "play video games"
+      },
+      {
+        "vocab_word_id": "VW4dc3697ef1408906",
+        "unit_id": "U76db2159020db211",
+        "word": "go cycling"
+      },
+      {
+        "vocab_word_id": "VWd4eb34b7b3d1901a",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "see the light show"
+      },
+      {
+        "vocab_word_id": "VWe0c16b5a413b725a",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "ride on the Hong Kong Observation Wheel"
+      },
+      {
+        "vocab_word_id": "VWc7c05dab8336114d",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "see an art exhibition"
+      },
+      {
+        "vocab_word_id": "VW85420175652d663c",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "visit a museum"
+      },
+      {
+        "vocab_word_id": "VW7d1da00f5479cf54",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "pray in a temple"
+      },
+      {
+        "vocab_word_id": "VWf0b0b267cb27885a",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "visit a walled village"
+      },
+      {
+        "vocab_word_id": "VWa2498b263d4b83bb",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "take photos of the Clock Tower"
+      },
+      {
+        "vocab_word_id": "VW2431dcbb5e6d2139",
+        "unit_id": "U1818fd12ad10a09a",
+        "word": "watch a Chinese opera show"
+      },
+      {
+        "vocab_word_id": "VW236adebc6619b908",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Korea"
+      },
+      {
+        "vocab_word_id": "VW8fd52b278d94a281",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Korean"
+      },
+      {
+        "vocab_word_id": "VWbfd23aa22b4b9bed",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Japan"
+      },
+      {
+        "vocab_word_id": "VW891de85bde7e3bce",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Japanese"
+      },
+      {
+        "vocab_word_id": "VW1d12dc4208c82003",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Thailand"
+      },
+      {
+        "vocab_word_id": "VW3d0c6151548a431c",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Thai"
+      },
+      {
+        "vocab_word_id": "VWdac19039d8518870",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Indonesia"
+      },
+      {
+        "vocab_word_id": "VWd064c04fc1afc5c8",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Indonesian"
+      },
+      {
+        "vocab_word_id": "VWba3d9f6494906d03",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Italy"
+      },
+      {
+        "vocab_word_id": "VW2b1cb3f8c405309c",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Italian"
+      },
+      {
+        "vocab_word_id": "VW893cb8a9fda1a6ea",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "America"
+      },
+      {
+        "vocab_word_id": "VW14c75fb27f888ee8",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "American"
+      },
+      {
+        "vocab_word_id": "VW016df1f7ebe6848d",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "China"
+      },
+      {
+        "vocab_word_id": "VW7f05bf7504b170e8",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Chinese"
+      },
+      {
+        "vocab_word_id": "VWc3d01458ddc7d862",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "watch a Chinese opera show"
+      },
+      {
+        "vocab_word_id": "VW5596f757cc62de34",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "see an art exhibition"
+      },
+      {
+        "vocab_word_id": "VWb3f6349eadbe3db3",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "visit a museum"
+      },
+      {
+        "vocab_word_id": "VW2dca424754f629f0",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "pray in a temple"
+      },
+      {
+        "vocab_word_id": "VW12d9ffb7fd6beef2",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "visit a walled village"
+      },
+      {
+        "vocab_word_id": "VW178c2f2b60ef6908",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "swim in Stanley Beach"
+      },
+      {
+        "vocab_word_id": "VW204d185bfc8e4c56",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "take photos of the Clock Tower"
+      },
+      {
+        "vocab_word_id": "VWf77b49b748ddf2a3",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "ride on the Star Ferry"
+      },
+      {
+        "vocab_word_id": "VW43019c8a023d789c",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "shop at the Ladies' Market"
+      },
+      {
+        "vocab_word_id": "VW1b8cccb2bf5edbc2",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "see the light show"
+      },
+      {
+        "vocab_word_id": "VWe77f67c95451db6a",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "ride on the Hong Kong Observation Wheel"
+      },
+      {
+        "vocab_word_id": "VWe6881de4be11ae52",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "hike up the Peak"
+      },
+      {
+        "vocab_word_id": "VWfbe9d57b4837a491",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "Korea"
+      },
+      {
+        "vocab_word_id": "VW31788a06f5c36191",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "Korean"
+      },
+      {
+        "vocab_word_id": "VW543e0924141734be",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "Indonesia"
+      },
+      {
+        "vocab_word_id": "VW0e94cccd18c432c1",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "Indonesian"
+      },
+      {
+        "vocab_word_id": "VW1ef9a0ee934c9aa8",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "Japan"
+      },
+      {
+        "vocab_word_id": "VW456f36d469355f91",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "Japanese"
+      },
+      {
+        "vocab_word_id": "VWc232b63fe82b23b9",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "kimchi"
+      },
+      {
+        "vocab_word_id": "VW26d1081a50aabaea",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "tempura"
+      },
+      {
+        "vocab_word_id": "VW4e039e1efccf5683",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "satay and peanut sauce"
+      },
+      {
+        "vocab_word_id": "VW2dc43c18e6d8e457",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "dip"
+      },
+      {
+        "vocab_word_id": "VW671b9d19956afffa",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "deep-fry"
+      },
+      {
+        "vocab_word_id": "VWb790b9f2b0d028ce",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "see the light show"
+      },
+      {
+        "vocab_word_id": "VW0eb9917159839988",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "ride on the Hong Kong Observation Wheel"
+      },
+      {
+        "vocab_word_id": "VW8565e6ed529b8bf6",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "pray in a temple"
+      },
+      {
+        "vocab_word_id": "VWc8356ec42a930b21",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "visit a museum"
+      },
+      {
+        "vocab_word_id": "VWc016fa4b9c6075f7",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "see an art exhibition"
+      },
+      {
+        "vocab_word_id": "VWf7d4830c7dadb071",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "watch a Chinese opera show"
+      },
+      {
+        "vocab_word_id": "VWd41b43ca418bf17e",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "visit a walled village"
+      },
+      {
+        "vocab_word_id": "VWfa99fc88b8df790c",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "take photos of the Clock Tower"
+      },
+      {
+        "vocab_word_id": "VWc487dfc7f216f503",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "snakes"
+      },
+      {
+        "vocab_word_id": "VW65aeec252a7a44e8",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "snails"
+      },
+      {
+        "vocab_word_id": "VWa14764d7701aef43",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "sneak"
+      },
+      {
+        "vocab_word_id": "VWa5ff743d462c316b",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "snow"
+      },
+      {
+        "vocab_word_id": "VWb47b29a3074a4001",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "Simon"
+      },
+      {
+        "vocab_word_id": "VW175d65060ba515d1",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "snoozed"
+      },
+      {
+        "vocab_word_id": "VWc267e0aff0b20d10",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "word": "snug"
+      },
+      {
+        "vocab_word_id": "VW0480d9ed6cf857e6",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "first trip"
+      },
+      {
+        "vocab_word_id": "VW73258c3f0b21a3d9",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "arrived"
+      },
+      {
+        "vocab_word_id": "VWdfeac3c6a5dd0ec8",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Clock Tower"
+      },
+      {
+        "vocab_word_id": "VWb4ab3aa0f2d44109",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Hong Kong Museum of Art"
+      },
+      {
+        "vocab_word_id": "VW61d0783c5476d3f0",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "Kowloon Walled City Park"
+      },
+      {
+        "vocab_word_id": "VW8bbcb6bb22f71b90",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "dim sum"
+      },
+      {
+        "vocab_word_id": "VWfa99545cbf990c78",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "chicken feet"
+      },
+      {
+        "vocab_word_id": "VWbe76591832d9da73",
+        "unit_id": "Uc39524f646c7b458",
+        "word": "New Territories"
+      }
+    ],
+    "Skills": [
+      {
+        "skill_id": "S76942e2219229615",
+        "unit_id": "U24efeeddf94680cd",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S99a03291507d4392",
+        "unit_id": "U24efeeddf94680cd",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "S472a9a3e76d2f29e",
+        "unit_id": "U24efeeddf94680cd",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S8e525f7493290a7d",
+        "unit_id": "U24efeeddf94680cd",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S5399a969beee52ef",
+        "unit_id": "U24efeeddf94680cd",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "Sbadc1db32805b99a",
+        "unit_id": "U07ed00f76b6bdcec",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S2e044a9f36b3c827",
+        "unit_id": "U07ed00f76b6bdcec",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "S40150b7d7bde89f4",
+        "unit_id": "U07ed00f76b6bdcec",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S76f6161e4c19b07e",
+        "unit_id": "U07ed00f76b6bdcec",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S1b584b2bc33cc8f9",
+        "unit_id": "U07ed00f76b6bdcec",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "S58c0e5cc2e2e03a1",
+        "unit_id": "U6c137830cf4791a0",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S78e18139cf8bafca",
+        "unit_id": "U6c137830cf4791a0",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "Scd67211896a529e3",
+        "unit_id": "U6c137830cf4791a0",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S334f007b53770053",
+        "unit_id": "U6c137830cf4791a0",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "Sd7bf997102e51448",
+        "unit_id": "U1818fd12ad10a09a",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S07bd1bd526606e08",
+        "unit_id": "U1818fd12ad10a09a",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "S2030adb5e899d75a",
+        "unit_id": "U1818fd12ad10a09a",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S651d33df0f77635f",
+        "unit_id": "U1818fd12ad10a09a",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "Sf42774d4344b4ef0",
+        "unit_id": "U1818fd12ad10a09a",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "Seea911035c8113fb",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S07d200eb795e0f7c",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "Sba3d220efd2b3378",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S548680c59a23e270",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S320536dc244a0caa",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "S1cd51e24b0f1b03a",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Reading"
+      },
+      {
+        "skill_id": "S28dbd4bcef4b601c",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S8ecfba329cefa6ca",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S1d86a8ac1f1eea6a",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Writing"
+      },
+      {
+        "skill_id": "S0898c2f373cd65fa",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "S19218b035f313ab1",
+        "unit_id": "Ua34ceb6507ecff0b",
+        "language_skill": "Phonics"
+      },
+      {
+        "skill_id": "S3c78824d29ca8532",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Listening"
+      },
+      {
+        "skill_id": "S28dbd4bcef4b601c",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Speaking"
+      },
+      {
+        "skill_id": "S4772ea298ca3c786",
+        "unit_id": "Uc39524f646c7b458",
+        "language_skill": "Phonics"
+      }
+    ],
+    "Edges": [
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VTce192e75e6d7399a",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "Ge6e5ac466f558030",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "Gb53453b0ffb065e2",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "Gc55ce3647cd2b577",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "Gdda07b0cacc783c5",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VT3fef2cc5d70c99a3",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW204cf07224957709",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW0b30332368e8de82",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VWba6b57043e58df37",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW6f5358f7977a3f41",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW09d25dd8341c3ac3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW285e6b9d31f870c3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VWf6ab2dfe772fb74e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VWd574cf6f388f627c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW29c272fa6b7bdbae",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VWa6e88fb759d1bc59",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW41c62975723a681e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW39796a26cd03c4f7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VWcd84d8af5c5096ce",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VWd3d627937ef2e18a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW3e4ea05f1a87839f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "VW856305c803fbd550",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "S76942e2219229615",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "S99a03291507d4392",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "S472a9a3e76d2f29e",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "S8e525f7493290a7d",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U24efeeddf94680cd",
+        "target_id": "S5399a969beee52ef",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "G39d8244993f61183",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "G10a056e1b09c5331",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "G604a59fd53023fcb",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VTb5f5349545a30cd3",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "Sbadc1db32805b99a",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "S2e044a9f36b3c827",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "S40150b7d7bde89f4",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "S76f6161e4c19b07e",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "S1b584b2bc33cc8f9",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "G5eff53bc214bd79f",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VTe9ff80d9110e978e",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "S58c0e5cc2e2e03a1",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "S78e18139cf8bafca",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "Scd67211896a529e3",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "S334f007b53770053",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "Ga81508a9c356717e",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "Gdb8ecc3d7ce7f9ca",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "Gc310a755ee9614d4",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "G7e3b6d52560977bd",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VT07c9bdb3cab88bdb",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VT9b7973cd72856e23",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW7c5c3171397d1aa6",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWd9974e037972556a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW70fc577fd69c7cb6",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW8eeba58013c085c2",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWe0560e82aeb3475b",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW62171ecce6ea7e15",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW093188dfc98c0093",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW298fceefe74b8eff",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWb02702d3ed79e4d0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW76b348366457b320",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW499ee28979bf64f0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWc667882bc3584e66",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW4da47d8187b18e25",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW85b163a51f79bf60",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW0813e24ae3c78e41",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW5f6684cf264c320d",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW1ac45c7566c20c36",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW359630285d069664",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW3077a75079bf24fd",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWbcc01ec73d9d5321",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWa28a01df7674549e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW0549e7ef687747b7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWdaeddd5220809b89",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWc5f9afe898681e1f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW11617fdfd4d2d5c2",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW780abbfd0b4942f9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW0dead9cca25f9011",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWdc17ccd3549102e9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW9fa2daaecf318655",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW84a6ce07fb5a9558",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWfc3588d34e5de12c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW2fdc9cce7ebc91b9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWc77452b7e506c5f9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWa396b1b9f9364ddb",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW2f79f262fa1e93f0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW3a3163b740a449c2",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW0d88d057cd7002d6",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW545c651d851d7b6d",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW26c12103ed1aeb28",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW85593362c16e9d07",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWb37e8ddb0d64aa0c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW0248aa5cdb0f8c07",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWd4a59163d5f948e4",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW003f10d10278ffdb",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW37c4ad9237df3cfa",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW2d5157ef6cbc8c9f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWc65e7c63bfecd235",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWdba601de8a1cd6da",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW491725d00e08a4f3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWb038af1520242b2d",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW4b8bd474bd246cfc",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWffb86c44deb9619e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWe8e9c1b07e3f7e47",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWb6090094c241fece",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWd021f0e2d8dfa7d3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWaf9a488957e7a876",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW4c8c1ddb65c6a626",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWc5a4bdd3af56ec0f",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW94f9f9263112a3c0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWc7126d9ee479c6e1",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW473b88f2bca778c3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWa76bd0e252c63933",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWd9305479189a865a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW33d3091c62d6842e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW4a23af86bd80611b",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW98073233774f7969",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWc534c9769adc6b0b",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWa1b0b2a2ac216995",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWdc3580a3954b60a5",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWca30784037b97b14",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWa911d5966c7fff23",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW0634f30b3f656b3e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW1ea0eaf9bf3afa80",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW2a0fc6cd3b1219fe",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW5939e213232c0dcf",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW0ec41f21cb9b28f4",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW63fcaca12326b120",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW368d879ce204cd24",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VW6969121051c00397",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VW4cea7a6bde05f02a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VW08403535904e3317",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VW87df97625905a9f8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VW67b31a5b93dfc560",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VW0d29869ecb2a5de5",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VWe76e4408795c9f34",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VW4598f93c62da0140",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VWf30aafd71155a676",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VT5bcaad952ceefcf6",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VW7b33eb2f099dbeeb",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VW054f76572352413a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VW3a3604641bbf5d3a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VWe9dea9942798cc13",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VWf3f7d6f292899f60",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VWfdd1a2a9e9b9ded5",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VW252c54762160db3a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U6c137830cf4791a0",
+        "target_id": "VW9e29df020a9d1caf",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VTcb4525b875ea5a6b",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VT8553d86bf867da41",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW5b0c813af6751477",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWb326fe095fea3784",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW487c45164e39259b",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWdca918bc78f95216",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW698a3d4dd2ae90c8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW950250aa425cb560",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW688b2361d06093bd",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VWe5324af3b5f6b3b3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U76db2159020db211",
+        "target_id": "VW4dc3697ef1408906",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U07ed00f76b6bdcec",
+        "target_id": "VTd1b2676dfe525be4",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VT0720492eb5ad73d1",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "Gd23d2df443a956f5",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "G23e5f1a2c6f1e2ac",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "Gd37858ab001ac975",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VT69de033ea11ab639",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VWd4eb34b7b3d1901a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VWe0c16b5a413b725a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VWc7c05dab8336114d",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VW85420175652d663c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VW7d1da00f5479cf54",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VWf0b0b267cb27885a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VWa2498b263d4b83bb",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "VW2431dcbb5e6d2139",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "Sd7bf997102e51448",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "S07bd1bd526606e08",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "S2030adb5e899d75a",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "S651d33df0f77635f",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "U1818fd12ad10a09a",
+        "target_id": "Sf42774d4344b4ef0",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "Ge16bfceccd330313",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "Gad7e2f546a10bd97",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "G9af48221649d2204",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VTef99355fae63f486",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "Seea911035c8113fb",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "S07d200eb795e0f7c",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "Sba3d220efd2b3378",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "S548680c59a23e270",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "S320536dc244a0caa",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "Gfc622923bf320b9e",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VTafc9f7047e9a5831",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VTffb077483c304f7e",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW236adebc6619b908",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW8fd52b278d94a281",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWbfd23aa22b4b9bed",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW891de85bde7e3bce",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW1d12dc4208c82003",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW3d0c6151548a431c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWdac19039d8518870",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWd064c04fc1afc5c8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWba3d9f6494906d03",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW2b1cb3f8c405309c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW893cb8a9fda1a6ea",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW14c75fb27f888ee8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW016df1f7ebe6848d",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW7f05bf7504b170e8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWc3d01458ddc7d862",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW5596f757cc62de34",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWb3f6349eadbe3db3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW2dca424754f629f0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW12d9ffb7fd6beef2",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW178c2f2b60ef6908",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW204d185bfc8e4c56",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWf77b49b748ddf2a3",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW43019c8a023d789c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW1b8cccb2bf5edbc2",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWe77f67c95451db6a",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWe6881de4be11ae52",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VT43f2fdbc0ee5f222",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VT763a2729d235afe9",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VWfbe9d57b4837a491",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW31788a06f5c36191",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW543e0924141734be",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW0e94cccd18c432c1",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW1ef9a0ee934c9aa8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW456f36d469355f91",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VWc232b63fe82b23b9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW26d1081a50aabaea",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW4e039e1efccf5683",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW2dc43c18e6d8e457",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW671b9d19956afffa",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VT5bb75aa0153e6a18",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VT674ec2c4ce2588f6",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VTcd91f5743e686aaf",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VT53236323572f8c69",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWb790b9f2b0d028ce",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW0eb9917159839988",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW8565e6ed529b8bf6",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWc8356ec42a930b21",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWc016fa4b9c6075f7",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWf7d4830c7dadb071",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWd41b43ca418bf17e",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWfa99fc88b8df790c",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S1cd51e24b0f1b03a",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S28dbd4bcef4b601c",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S8ecfba329cefa6ca",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S1d86a8ac1f1eea6a",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S0898c2f373cd65fa",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VWc487dfc7f216f503",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW65aeec252a7a44e8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VWa14764d7701aef43",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VWa5ff743d462c316b",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VWb47b29a3074a4001",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VW175d65060ba515d1",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "VWc267e0aff0b20d10",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Ua34ceb6507ecff0b",
+        "target_id": "S19218b035f313ab1",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "Gcf90395b038c1a8d",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "G88a06d5f5a8677e6",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "Gef6ff7a56bcda732",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "Gcfa5dabf0dddd747",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "G299cac56c5671f46",
+        "relation_type": "teaches",
+        "source_type": "Unit",
+        "target_type": "GrammarPoint"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VT146b0d5d710d2110",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VT518fdb906b5d2443",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VT2aff394e9790a4d3",
+        "relation_type": "covers_theme",
+        "source_type": "Unit",
+        "target_type": "VocabularyTheme"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW0480d9ed6cf857e6",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW73258c3f0b21a3d9",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWdfeac3c6a5dd0ec8",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWb4ab3aa0f2d44109",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW61d0783c5476d3f0",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VW8bbcb6bb22f71b90",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWfa99545cbf990c78",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "VWbe76591832d9da73",
+        "relation_type": "teaches_word",
+        "source_type": "Unit",
+        "target_type": "VocabularyWord"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S3c78824d29ca8532",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S28dbd4bcef4b601c",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      },
+      {
+        "source_id": "Uc39524f646c7b458",
+        "target_id": "S4772ea298ca3c786",
+        "relation_type": "develops",
+        "source_type": "Unit",
+        "target_type": "Skill"
+      }
+    ]
+  },
+  "extractions_by_document": [
+    {
+      "grade": "P3",
+      "source_file": "p3b.pdf",
+      "units": [
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [],
+          "vocabulary_themes": [],
+          "vocabulary_words": [],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Ming's busy week",
+          "grammar_points": [],
+          "vocabulary_themes": [
+            "Places and activities"
+          ],
+          "vocabulary_words": [],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [],
+          "vocabulary_themes": [],
+          "vocabulary_words": [],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Ming's busy week",
+          "grammar_points": [
+            "Use the simple past tense to describe past events.",
+            "Use the simple past tense to ask questions.",
+            "Use prepositions to indicate time.",
+            "Use capital letters to begin days of the week."
+          ],
+          "vocabulary_themes": [
+            "days and activities"
+          ],
+          "vocabulary_words": [
+            "go jogging",
+            "go cycling",
+            "play volleyball",
+            "yesterday",
+            "today",
+            "tomorrow",
+            "last night",
+            "last week",
+            "at the weekend",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening",
+            "Phonics"
+          ]
+        },
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [
+            "simple past tense to talk about past events",
+            "reporting verbs in direct speech",
+            "formulaic expressions to request help"
+          ],
+          "vocabulary_themes": [
+            "helping people"
+          ],
+          "vocabulary_words": [],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening",
+            "Phonics"
+          ]
+        },
+        {
+          "unit_title": "Unit 2",
+          "grammar_points": [
+            "simple past tense to ask questions"
+          ],
+          "vocabulary_themes": [
+            "activities"
+          ],
+          "vocabulary_words": [],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Phonics"
+          ]
+        },
+        {
+          "unit_title": "Unit 3",
+          "grammar_points": [
+            "Simple present",
+            "Present continuous (is/am/are)",
+            "Simple past",
+            "Irregular verbs"
+          ],
+          "vocabulary_themes": [
+            "Irregular verbs",
+            "Vocabulary list"
+          ],
+          "vocabulary_words": [
+            "be",
+            "being",
+            "was/were",
+            "bring",
+            "bringing",
+            "brought",
+            "buy",
+            "buying",
+            "bought",
+            "do",
+            "doing",
+            "did",
+            "draw",
+            "drawing",
+            "drew",
+            "eat",
+            "eating",
+            "ate",
+            "fall",
+            "falling",
+            "fell",
+            "find",
+            "finding",
+            "found",
+            "fly",
+            "flying",
+            "flew",
+            "get",
+            "getting",
+            "got",
+            "give",
+            "giving",
+            "gave",
+            "go",
+            "going",
+            "went",
+            "have",
+            "having",
+            "had",
+            "hide",
+            "hiding",
+            "hid",
+            "make",
+            "making",
+            "made",
+            "meet",
+            "meeting",
+            "met",
+            "read",
+            "reading",
+            "read",
+            "ride",
+            "riding",
+            "rode",
+            "say",
+            "saying",
+            "said",
+            "see",
+            "seeing",
+            "saw",
+            "sing",
+            "singing",
+            "sang",
+            "sit",
+            "sitting",
+            "sat",
+            "sleep",
+            "sleeping",
+            "slept",
+            "swim",
+            "swimming",
+            "swam",
+            "tell",
+            "telling",
+            "told",
+            "write",
+            "writing",
+            "wrote"
+          ],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [],
+          "vocabulary_themes": [],
+          "vocabulary_words": [
+            "boutique",
+            "shoe shop",
+            "music shop",
+            "computer shop",
+            "sports shop",
+            "sweater",
+            "CD",
+            "laptop computer",
+            "sports shoe"
+          ],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 2",
+          "grammar_points": [],
+          "vocabulary_themes": [
+            "Actions/Phrases"
+          ],
+          "vocabulary_words": [
+            "visit old people",
+            "nod your head",
+            "wave goodbye",
+            "take a box down",
+            "buy a flag",
+            "show the way",
+            "give someone my seat",
+            "carry a bag"
+          ],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 3",
+          "grammar_points": [],
+          "vocabulary_themes": [
+            "Days/Time",
+            "Activities"
+          ],
+          "vocabulary_words": [
+            "yesterday",
+            "today",
+            "tomorrow",
+            "weekend",
+            "go jogging",
+            "watch a movie",
+            "play volleyball",
+            "play video games",
+            "go cycling"
+          ],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [],
+          "vocabulary_themes": [
+            "shops"
+          ],
+          "vocabulary_words": [],
+          "language_skills": []
+        }
+      ]
+    },
+    {
+      "grade": "P5",
+      "source_file": "p5b.pdf",
+      "units": [
+        {
+          "unit_title": "Unit 2 More places to see in Hong Kong",
+          "grammar_points": [],
+          "vocabulary_themes": [
+            "Places and activities"
+          ],
+          "vocabulary_words": [],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 2: More places to see in Hong Kong",
+          "grammar_points": [
+            "Use 'for' and 'since' to talk about time",
+            "Use the present perfect tense to ask and answer questions",
+            "Use 'ever' and 'never' to ask and answer questions"
+          ],
+          "vocabulary_themes": [
+            "what tourists do in Hong Kong"
+          ],
+          "vocabulary_words": [
+            "see the light show",
+            "ride on the Hong Kong Observation Wheel",
+            "see an art exhibition",
+            "visit a museum",
+            "pray in a temple",
+            "visit a walled village",
+            "take photos of the Clock Tower",
+            "watch a Chinese opera show"
+          ],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening",
+            "Phonics"
+          ]
+        },
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [
+            "use ‘for’ and ‘since’ to talk about time",
+            "use the present perfect tense to ask and answer questions",
+            "use ‘ever’ and ‘never’ to ask and answer questions"
+          ],
+          "vocabulary_themes": [
+            "things to do in Hong Kong"
+          ],
+          "vocabulary_words": [],
+          "language_skills": [
+            "Reading",
+            "Writing",
+            "Speaking",
+            "Listening",
+            "Phonics"
+          ]
+        },
+        {
+          "unit_title": "Unit 2",
+          "grammar_points": [
+            "How to make suggestions and give responses"
+          ],
+          "vocabulary_themes": [
+            "Countries and nationalities",
+            "What tourists do in Hong Kong"
+          ],
+          "vocabulary_words": [
+            "Korea",
+            "Korean",
+            "Japan",
+            "Japanese",
+            "Thailand",
+            "Thai",
+            "Indonesia",
+            "Indonesian",
+            "Italy",
+            "Italian",
+            "America",
+            "American",
+            "China",
+            "Chinese",
+            "watch a Chinese opera show",
+            "see an art exhibition",
+            "visit a museum",
+            "pray in a temple",
+            "visit a walled village",
+            "swim in Stanley Beach",
+            "take photos of the Clock Tower",
+            "ride on the Star Ferry",
+            "shop at the Ladies' Market",
+            "see the light show",
+            "ride on the Hong Kong Observation Wheel",
+            "hike up the Peak"
+          ],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [],
+          "vocabulary_themes": [
+            "Countries and nationalities",
+            "Food and cooking methods"
+          ],
+          "vocabulary_words": [
+            "Korea",
+            "Korean",
+            "Indonesia",
+            "Indonesian",
+            "Japan",
+            "Japanese",
+            "kimchi",
+            "tempura",
+            "satay and peanut sauce",
+            "dip",
+            "deep-fry"
+          ],
+          "language_skills": []
+        },
+        {
+          "unit_title": "Unit 2",
+          "grammar_points": [],
+          "vocabulary_themes": [
+            "places to see in Hong Kong",
+            "travel guide",
+            "international food",
+            "tour guide book"
+          ],
+          "vocabulary_words": [
+            "see the light show",
+            "ride on the Hong Kong Observation Wheel",
+            "pray in a temple",
+            "visit a museum",
+            "see an art exhibition",
+            "watch a Chinese opera show",
+            "visit a walled village",
+            "take photos of the Clock Tower"
+          ],
+          "language_skills": [
+            "Reading",
+            "Speaking",
+            "Listening",
+            "Writing",
+            "Phonics"
+          ]
+        },
+        {
+          "unit_title": "Unit 1",
+          "grammar_points": [],
+          "vocabulary_themes": [],
+          "vocabulary_words": [
+            "snakes",
+            "snails",
+            "sneak",
+            "snow",
+            "Simon",
+            "snoozed",
+            "snug"
+          ],
+          "language_skills": [
+            "Phonics"
+          ]
+        },
+        {
+          "unit_title": "Unit 2",
+          "grammar_points": [
+            "Present perfect tense (\"I've been to...\", \"Have you been to...yet?\")",
+            "Present perfect continuous / \"since\" + date (\"I have been here since the 10th of May.\")",
+            "\"will\" for future (\"I will be here for one week.\")",
+            "\"do\" for simple present questions (\"Do you like...?\")",
+            "\"When did...?\" for past simple questions"
+          ],
+          "vocabulary_themes": [
+            "Travel and tourism",
+            "Food and preferences",
+            "Hong Kong landmarks"
+          ],
+          "vocabulary_words": [
+            "first trip",
+            "arrived",
+            "Clock Tower",
+            "Hong Kong Museum of Art",
+            "Kowloon Walled City Park",
+            "dim sum",
+            "chicken feet",
+            "New Territories"
+          ],
+          "language_skills": [
+            "Listening",
+            "Speaking",
+            "Phonics"
+          ]
+        }
+      ]
+    }
+  ]
+}
